@@ -27,7 +27,7 @@ public class SuthanaLab : ModuleRules
 			{
 				"Core",
 				// ... add other public dependencies that you statically link with here ...
-				"NavigationSystem", "AIModule", "Networking", "Sockets", "InputCore"
+				"NavigationSystem", "AIModule", "GameplayTasks", "Networking", "Sockets", "InputCore"
             }
 			);
 			
@@ -39,8 +39,9 @@ public class SuthanaLab : ModuleRules
 				"Engine",
 				"Slate",
 				"SlateCore",
+				"UMG",
 				// ... add private dependencies that you statically link with here ...
-				"NavigationSystem", "AIModule", "Networking", "Sockets", "InputCore"
+				"NavigationSystem", "AIModule", "GameplayTasks", "Networking", "Sockets", "InputCore"
             }
 			);
 		
